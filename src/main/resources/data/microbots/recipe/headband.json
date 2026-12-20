@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "NNN",
+  "NRN"
+ ],
+ "key": {
+  "N": "minecraft:iron_nugget",
+  "R": "minecraft:redstone"
+ },
+ "result": {
+  "id": "minecraft:nautilus_shell",
+  "count": 1,
+  "components": {
+   "minecraft:item_model": "microbots:headband",
+   "minecraft:custom_name": {
+    "text": "Neuro-Headband",
+    "italic": false,
+    "color": "aqua"
+   }
+  }
+ }
+}
